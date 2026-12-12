@@ -3,7 +3,8 @@ set -eu
 cd "$(dirname "$0")"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-python3 -m unittest -v test_lab
+export PYTHONDONTWRITEBYTECODE=1
+python3 -m unittest -v test_lab test_certify
 rustc --edition 2021 -D warnings --test recover.rs -o "$tmp/test"
 "$tmp/test"
 rustc --edition 2021 -D warnings recover.rs -o "$tmp/scan"
