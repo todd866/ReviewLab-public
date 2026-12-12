@@ -1,0 +1,11 @@
+{
+  "base": [],
+  "costs": {"mode": 1, "left": 2, "right": 2},
+  "target": "score",
+  "rows": [
+    {"mode": 0, "left": 0, "right": 0, "score": 0},
+    {"mode": 0, "left": 1, "right": 0, "score": 1},
+    {"mode": 1, "left": 0, "right": 0, "score": 1},
+    {"mode": 1, "left": 0, "right": 1, "score": 0}
+  ]
+}
